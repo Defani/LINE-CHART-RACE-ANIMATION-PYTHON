@@ -8,10 +8,12 @@
 An animated line chart visualizing the temporal dynamics of **Forest Formation (Formasi Hutan)** and **Oil Palm Plantation (Sawit)** land cover areas in **Aceh Tamiang Regency, Indonesia** from 2000 to 2024. Built with Python, `matplotlib.animation`, and `pandas`.
 
 ---
+![Tambahkan subjudul](https://github.com/user-attachments/assets/c074b94b-e188-456d-94a9-2311579e92f2)
 
 ## 📌 Overview
 
-This notebook produces a frame-by-frame animated line plot that progressively reveals land cover area changes across six temporal snapshots (2000, 2005, 2010, 2015, 2020, 2024). The animation is exported as a `.gif` file and also rendered interactively in Jupyter/Colab via `to_jshtml()`.
+This notebook produces a frame-by-frame animated line plot that progressively reveals land cover area changes across six temporal snapshots (2000, 2005, 2010, 2015, 2020, 2024). The animation is exported as a 
+ile and also rendered interactively in Jupyter/Colab via `to_jshtml()`.
 
 The visualization is intended to support land change analysis in the context of tropical deforestation monitoring, particularly in areas experiencing oil palm encroachment into forested landscapes — a critical concern for mangrove and peatland carbon stock assessments in coastal Aceh.
 
@@ -159,8 +161,6 @@ Institution : Universitas Kuningan
 
 ## 📝 License
 
-This project is licensed under the **MIT License**. See `LICENSE` for details.
-
+This project is licensed under the **MIT License**.
 ---
 
-> *Developed as part of land cover change analysis supporting mangrove ecosystem and carbon stock research in coastal Aceh, Indonesia.*
