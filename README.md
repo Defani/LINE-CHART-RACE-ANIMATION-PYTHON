@@ -1,4 +1,4 @@
-# 🌿 Temporal Land Cover Animation — Forest vs Oil Palm (Aceh Tamiang, 2000–2024)
+# 🌿 Temporal Line Chart Animation — Forest vs Oil Palm (Aceh Tamiang, 2000–2024)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-Animation-orange?logo=matplotlib)
